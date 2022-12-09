@@ -38,11 +38,3 @@ ROBOT,any automatically operated machine that replaces human effort,though it ma
 
 ![image](https://user-images.githubusercontent.com/119513344/206489201-7512bc83-e818-4541-83a5-8791da5b2c57.png)
 
-**IMPORTANCE OF A ROBOT**
-* 
-* 
-* 
-* 
-* 
-
-
