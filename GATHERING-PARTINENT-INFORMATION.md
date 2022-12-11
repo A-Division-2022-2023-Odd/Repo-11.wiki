@@ -50,6 +50,17 @@ ROBOT,any automatically operated machine that replaces human effort,though it ma
 ![image](https://user-images.githubusercontent.com/119513344/206902467-2134a678-714c-4ffc-8e83-a4a804bb1e4b.png)
 ![image](https://user-images.githubusercontent.com/119513344/206902387-8f6a4189-8a04-4b5b-9d88-83d2c8dfb2ac.png)
 
+**ADVANTAGES OF ROBOTS**
+* In many situations robots can increase productivity,efficiency,quality and consistency of products.
+* They can be very accurate.
+* Robots can work in environments which are unsafe for humans-in the nuclear or chemical industries .
+* Robots have some sensors\actuators  which are more capable than humans.
+
+**DISADVANTAGES OF ROBOTS**
+* The use of robots can create economic problems if they replace human jobs.
+* Robots can only do what they are told to do-they can't improvise.
+* Although robots can be superior to humans in some ways,they are less dextrous than humans,they don't have such  powerful brains,and cannot compete with a human's ability to understand what they can see.
+
 
 
 
