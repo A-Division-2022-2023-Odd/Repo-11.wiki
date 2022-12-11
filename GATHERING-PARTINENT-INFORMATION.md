@@ -3,12 +3,12 @@
 ****TEAM-11**** 
 
 **NEED STATEMENT--POOJARI BOT**
-A temple in Dharwad has many visitors visiting each day.The
-1]Aarathi to god
+A temple in Dharwad has many visitors visiting each day.The temple priest needs help in performing some tasks such as,
+1]Performing Aarathi to god with lamps or agarbatti
 2]Decorating the idol by flowers
 3]Singing songs,mantras
 4]Ringing bells and drums
-5]Serving thirtha etc.........Because, many of the visitors are visiting to the temple everyday.
+5]Serving thirtha etc........
 
 **INTRODUCTION--**
 **WHAT Actually is the robot?**
@@ -31,7 +31,7 @@ ROBOT,any automatically operated machine that replaces human effort,though it ma
 
 |SL NO|NAME|ROLL NO|IDEA|LINK|WORKING PRINCIPLE|COMPONENTS USED|
 |-----|----|-------|----|----|-----------------|---------------|
-|1.|Jayalaxmi.m.g|115|Aarathi performing robot with ringing of instruments| https://www.youtube.com/watch?v=oIy_RUr7rlo|   |body\frame,drivetrain,manipulators,sensor,actuator,control system,robot and effector,motor,robotic arm,central processing unit.|
+|1.|Jayalaxmi.m.g|115|Aarathi performing robot with ringing of instruments| https://www.youtube.com/watch?v=oIy_RUr7rlo  https://www.youtube.com/shorts/kqM-VF5pPxc|The robotic arm positions itself to access workpieces during operation and then uses the end-effector to finish a task.It also need to be programmed to carry out manufacturing tasks.Manual motion can be used to programs in some robotic arms.   |body\frame,drivetrain,manipulators,sensor,actuator,control system,robot and effector,motor,robotic arm,central processing unit.|
 |2.|
 |3.|
 |4.|
