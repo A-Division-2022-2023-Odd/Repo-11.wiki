@@ -3,7 +3,7 @@
 ****TEAM-11**** 
 
 **NEED STATEMENT--POOJARI BOT**
-A priest is in need of some systems,which performs differnt tasks like;
+A temple in Dharwad has many visitors visiting each day.The
 1]Aarathi to god
 2]Decorating the idol by flowers
 3]Singing songs,mantras
