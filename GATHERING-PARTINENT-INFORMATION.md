@@ -38,3 +38,20 @@ ROBOT,any automatically operated machine that replaces human effort,though it ma
 
 ![image](https://user-images.githubusercontent.com/119513344/206489201-7512bc83-e818-4541-83a5-8791da5b2c57.png)
 
+**SIGNIFICANCE OF RINGING OF INSTRUMENTS**
+* BELLS AND OTHER INSTRUMENTS are signs of auspiciousness and aid in invoking the lord.
+* In a temple, a bell is rung while entering a temple,during a pooja,yajna,aarathi,and on special occasions as part of different rituals.
+* The sound from the bell creates waves of OM,which is a sacred sound in hinduism and also a sign of positivity.
+* Ringing of bells and other instruments helps in gaining god's recognition.
+
+![image](https://user-images.githubusercontent.com/119513344/206902168-f363b3df-7db7-4144-8c1e-d33db6701126.png) 
+![image](https://user-images.githubusercontent.com/119513344/206902226-208d4225-004f-4c91-a45c-07700612e5f4.png) 
+![image](https://user-images.githubusercontent.com/119513344/206902263-3c341d12-8579-43dc-8425-5b1585ff49e0.png) 
+![image](https://user-images.githubusercontent.com/119513344/206902467-2134a678-714c-4ffc-8e83-a4a804bb1e4b.png)
+![image](https://user-images.githubusercontent.com/119513344/206902387-8f6a4189-8a04-4b5b-9d88-83d2c8dfb2ac.png)
+
+
+
+
+
+
