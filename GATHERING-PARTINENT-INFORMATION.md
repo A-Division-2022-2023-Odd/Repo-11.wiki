@@ -29,9 +29,9 @@ ROBOT,any automatically operated machine that replaces human effort,though it ma
 
 
 
-|SL NO|ROLL NO|IDEA|LINK|WORKING PRINCIPLE|COMPONENTS USED|
-|-----|-------|----|----|-----------------|---------------|
-|1.|115|Aarathi performing robot with ringing of bells and drums| https://www.youtube.com/watch?v=oIy_RUr7rlo|   |body\frame,drivetrain,manipulators,sensor,actuator,control system,robot and effector,motor,robotic arm,central processing unit.|
+|SL NO|NAME|ROLL NO|IDEA|LINK|WORKING PRINCIPLE|COMPONENTS USED|
+|-----|----|-------|----|----|-----------------|---------------|
+|1.|Jayalaxmi.m.g|115|Aarathi performing robot with ringing of instruments| https://www.youtube.com/watch?v=oIy_RUr7rlo|   |body\frame,drivetrain,manipulators,sensor,actuator,control system,robot and effector,motor,robotic arm,central processing unit.|
 |2.|
 |3.|
 |4.|
