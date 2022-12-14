@@ -32,7 +32,7 @@ ROBOT,any automatically operated machine that replaces human effort,though it ma
 |SL NO|NAME|ROLL NO|IDEA|LINK|WORKING PRINCIPLE|COMPONENTS USED|
 |-----|----|-------|----|----|-----------------|---------------|
 |1.|Jayalaxmi.m.g|115|Aarathi performing robot with ringing of instruments| https://www.youtube.com/watch?v=oIy_RUr7rlo  https://www.youtube.com/shorts/kqM-VF5pPxc|The robotic arm positions itself to access workpieces during operation and then uses the end-effector to finish a task.It also need to be programmed to carry out manufacturing tasks.Manual motion can be used to programs in some robotic arms.   |body\frame,drivetrain,manipulators,sensor,actuator,control system,robot and effector,motor,robotic arm,central processing unit.|
-|2.|
+|2.|shreyas v k|154|robot serving prasad|https://youtu.be/l-N257IAqUM https://timesofindia.indiatimes.com/city/ahmedabad/when-robots-bring-your-food/articleshow/66715544.cms|The robotic arm positions itself to access workpieces during operation and then uses the end-effector to finish a task.It also need to be programmed to carry out manufacturing tasks.Manual motion can be used to programs in some robotic arms.|body\frame,drivetrain,manipulators,sensor,actuator,control system,robot and effector,motor,robotic arm,central processing unit.
 |3.|
 |4.|
 
