@@ -30,7 +30,22 @@ NAME:Jayalaxmi.m.g  ;ROLL NO:115
 |||* Sensor|the sensing principle of an optical sensor is based on shifts in the characteristic optical signal of an optical platform|
 |||* Drive train|the engine that produces the power to the driving wheels that use this mechanical power to rotate the axle|
 |||* body\frame,robot and effector,processing unit etc...||
-                                                       
+
+![image](https://user-images.githubusercontent.com/119513344/207905803-afc29790-379c-4982-b347-cda15b6228ac.png)
+
+
+### PRINCIPLE: The robotic arm positions itself  access workpieces during operation and then uses the end-effector to finish a task.it also need to be programme to carry out manufacturing tasks.manual motion can be used to programs in some robotic arms.
+
+## **SIGNIFICANCE OF RINGING OF INSTRUMENTS**
+* Bells and other instruments are signs of auspiciousness and aid in invoking the lord.
+* In a temple,a bell is rung while entering a temple,during a pooja,yajna,aarathi,and on special occasions as a part of different rituals.
+* Ringing of bells and other instruments helps in gaining god's recognition.   
+![image](https://user-images.githubusercontent.com/119513344/207904336-b566237a-2990-4e92-b17a-9fbd4725303a.png)
+![image](https://user-images.githubusercontent.com/119513344/207904525-46bbf373-a459-4eac-a4ec-ab19e07d8d6a.png)
+![image](https://user-images.githubusercontent.com/119513344/207904638-a1e5adc6-ed30-4d9e-bd2d-b6d1a60e3faf.png)
+
+
+                                                    
 
  
  
