@@ -1,4 +1,4 @@
-# NEED STATEMENT:Poojari Bot: A temple in dharwad has many visitors visiting each day. The temple priest is in need for performing some tasks such as sing and perform arthi with lamps and agarbatti, serve theertha etc.
+### NEED STATEMENT:Poojari Bot: A temple in dharwad has many visitors visiting each day. The temple priest is in need for performing some tasks such as sing and perform arthi with lamps and agarbatti, serve theertha etc.
 ![image](https://user-images.githubusercontent.com/119517776/207939699-de81f9d5-03e2-4100-8522-2b87042335e7.png)
 
 
