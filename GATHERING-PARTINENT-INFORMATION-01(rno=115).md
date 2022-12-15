@@ -33,8 +33,8 @@ NAME:Jayalaxmi.m.g  ;ROLL NO:115
 
 ![image](https://user-images.githubusercontent.com/119513344/207905803-afc29790-379c-4982-b347-cda15b6228ac.png)
 
-
-### PRINCIPLE: The robotic arm positions itself  access workpieces during operation and then uses the end-effector to finish a task.it also need to be programme to carry out manufacturing tasks.manual motion can be used to programs in some robotic arms.
+### PRINCIPLE:
+The robotic arm positions itself  access workpieces during operation and then uses the end-effector to finish a task.it also need to be programme to carry out manufacturing tasks.manual motion can be used to programs in some robotic arms.
 
 ## **SIGNIFICANCE OF RINGING OF INSTRUMENTS**
 * Bells and other instruments are signs of auspiciousness and aid in invoking the lord.
