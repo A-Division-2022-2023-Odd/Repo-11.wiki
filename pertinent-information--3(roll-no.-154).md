@@ -13,7 +13,7 @@ NEED STATEMENT:Poojari Bot: A temple in dharwad has many visitors visiting each 
 
 
 
-Introduction:robotics is the intersection science, engineering,and technology that produces machines called robots.
+#**Introduction:robotics is the intersection science, engineering,and technology that produces machines called robots.**
 *What's a robot?=>A robot is a programmable machine that can complete a task. robots are widely used in manufacturing, transport, space exploration, laboratory research and mass production of consumer and so on.
 '''
 Need of poojari bot in our society:
