@@ -15,7 +15,7 @@ NEED STATEMENT:Poojari Bot: A temple in dharwad has many visitors visiting each 
 
 Introduction:robotics is the intersection science, engineering,and technology that produces machines called robots.
 *What's a robot?=>A robot is a programmable machine that can complete a task. robots are widely used in manufacturing, transport, space exploration, laboratory research and mass production of consumer and so on.
-
+'''
 Need of poojari bot in our society:
 1.Poojari bot conducts simple tasks and support in performing aarti, serving prasadam, etc.
 2.Reduces human effort.
@@ -23,7 +23,7 @@ Need of poojari bot in our society:
 4.In order to balance the quantity of prasadam serving.
 5.In order to fix proper distribution time.
 
-
+'''
 
 
 
