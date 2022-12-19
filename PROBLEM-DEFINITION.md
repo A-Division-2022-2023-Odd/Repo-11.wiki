@@ -6,7 +6,7 @@ Everyone today, especially our generation strongly believes in God. So the numbe
 
 ## **Some basic questions and answers:**
 |Sl.no|                                          questions |                                         answer|objective\constraints\functions|
-|-----|----------------------------------------------------|-----------------------------------------------|--|
+|-----|----------------------------------------------------|-----------------------------------------------|-------------------------------|
 |1.|	  What should be the size of a robot ?     |                                the size should be        2ft *2ft *2ft|
 |2.|Do you want the robot to be static or movable| it should be movable|
 |3.|  What should be the weight of robot?                     |      it  should be light weight|
