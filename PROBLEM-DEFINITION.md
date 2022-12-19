@@ -7,23 +7,23 @@ Everyone today, especially our generation strongly believes in God. So the numbe
 ## **Some basic questions and answers:**
 |Sl.no|                                          questions |                                         answer|objective\constraints\functions|
 |-----|----------------------------------------------------|-----------------------------------------------|-------------------------------|
-|1.|	  What should be the size of a robot ?     |                                the size should be        2ft *2ft *2ft|
-|2.|Do you want the robot to be static or movable| it should be movable|
-|3.|  What should be the weight of robot?                     |      it  should be light weight|
-|4.|	  What specific design is needed for a robot?         |            It should be aesthetically pleasing|
-|5.|	  Do you want the robot to be automatic?                      |    It should be semi-automatic.|
-|6.|	 How much time duration is needed for the bell to ring?| It should be 2 mins continuously |
-|7.|	How much should be the maximum budget?                                |It should be around rs. 4000|
-|8.|	Do you need any indicators like lighting, audio? |                Indicators are needed to indicate that the system is on.|
-|9.|	How much should be the maximum sound frequency?  | It should be audible enough|
-|10.|	Where should machine be placed?   |                                   It should be placed where the pooja is taking place|
-|11.|	What type of poojam robot do you prefer?   |                       A robot should ring the bells along with the drums|
-|12.|	Do you need instruments other than bell?          |                Yes|
-|13.|	On what should it to be used, electricity or other?    |             It should run on the electricity|
-|14.|	Do you want user friendly system?                       |             Yes I need a user friendly system|
-|15.|	What additional task you want the system to do?          |   It should be able to chant mantras|
-|16.|	What is time duration you want us to prepare the system?| About 3 months|
-|17.	|Do you want the robot to be attractive?                               |Yes| 
+|1.|	  What should be the size of a robot ?     |                                the size should be        2ft *2ft *2ft|constraint|
+|2.|Do you want the robot to be static or movable| it should be movable|objective|
+|3.|  What should be the weight of robot?                     |      it  should be light weight|objective|
+|4.|	  What specific design is needed for a robot?         |            It should be aesthetically pleasing|objective|
+|5.|	  Do you want the robot to be automatic?                      |    It should be semi-automatic.|objective|
+|6.|	 How much time duration is needed for the bell to ring?| It should be 2 mins continuously |constraint|
+|7.|	How much should be the maximum budget?                                |It should be around rs. 4000|constraint|
+|8.|	Do you need any indicators like lighting, audio? |                Indicators are needed to indicate that the system is on.|function|
+|9.|	How much should be the maximum sound frequency?  | It should be audible enough|function|
+|10.|	Where should machine be placed?   |                                   It should be placed where the pooja is taking place|objective|
+|11.|	What type of poojam robot do you prefer?   |                       A robot should ring the bells along with the drums|constraint|
+|12.|	Do you need instruments other than bell?          |                Yes|constraint|
+|13.|	On what should it to be used, electricity or other?    |             It should run on the electricity|objective|
+|14.|	Do you want user friendly system?                       |             Yes I need a user friendly system|objective|
+|15.|	What additional task you want the system to do?          |   It should be able to chant mantras|function|
+|16.|	What is time duration you want us to prepare the system?| About 3 months|constraint|
+|17.	|Do you want the robot to be attractive?                               |Yes| objective|
 
 ## **Identify the Objectives:**
 |sl.no|objectives|
