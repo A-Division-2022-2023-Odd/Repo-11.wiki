@@ -61,9 +61,8 @@ Design a semi automatic poojari robot which is 2ft*2ft*2ft , portable and user f
 |Sl.No.|                                              Functions|
 |------|-------------------------------------------------------|
 |1.|	                                               Indicate to on and off.|
-|2.|	                                               It is should be audible enough.|
-|3.|	                                               a robot should ring bells ,along with the drums.|
-|4.|	                                               it should also be able to chant mantras.|
+|2.|	                                               a robot should ring bells ,along with the drums.|
+|3.|	                                               it should also be able to chant mantras.|
 
 ### **Problem Definition Version (Function Version):**
 The poojari bot should be portable, light weight, semi-automatic, run on electricity and have a pleasing outlook. Design a semi automatic poojari robot which is 2ft*2ft*2ft , portable and user friendly. The instrument bell of the robot should at least work for 2 mins continuously. The budget of the robot should not exceed 4000. The robot is made up of various instruments. In order to prepare a good robot, it will take maximum of 3 months. The robots should be audible enough. The indicators of robots should work properly. The bells pf the robots should ring along with the plying of drums. And the robots should also chant mantras.
