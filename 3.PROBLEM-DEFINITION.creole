@@ -5,8 +5,7 @@ A temple in Dharwad has many visitors visiting each day. The temple priest in is
 Everyone today, especially our generation strongly believes in God. So the number of devotees coming to temple is increasing day by day. In order to manage the increasing crowd in 21st century robots can be useful. 
 
 ## **3.1 Some basic questions and answers:**
-|Sl.no|                                          questions |                                         answer|objective\constraints\functions|
-|-----|----------------------------------------------------|-----------------------------------------------|-------------------------------|
+|Sl.no|                                          questions |                                         answer|objective\constraints\functions
 |1.|	  What should be the size of a robot ?     |                                the size should be        2ft *2ft *2ft|constraint|
 |2.|Do you want the robot to be static or movable| it should be movable|objective|
 |3.|  What should be the weight of robot?                     |      it  should be light weight|objective|
@@ -30,7 +29,6 @@ Everyone today, especially our generation strongly believes in God. So the numbe
 
 ## **3.2 Identify the Objectives:**
 |sl.no|objectives|
-|-----|----------|
 |1.|Robot should be movable|
 |2.|The robot should be light weight|
 |3.|It should be aesthetically pleasing look|
@@ -45,7 +43,6 @@ Design a bot that should be portable, light weight, semi automatic, run on elect
 
 ## **3.3 Identify the constraints:**
 |Sl.No. |                                                 Constraints|
-|-------|------------------------------------------------------------|
 |1.|	                                                       The size of the robot should be 2ft*2ft*2ft|
 |2.|	                                                        The bell should ring  2 mins continously|
 |3.|	                                                        The maximum budget for the robot should be rs. 4000|
@@ -62,7 +59,6 @@ Design a semi automatic poojari robot which is 2ft*2ft*2ft , portable and user f
 
 ## **3.4 Identify the functions:**
 |Sl.No.|                                              Functions|
-|------|-------------------------------------------------------|
 |1.|	                                               Indicate to on and off.|
 |2.|	                                               a robot should ring bells ,along with the drums.|
 |3.|	                                               it should also be able to chant mantras.|
